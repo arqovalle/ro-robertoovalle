@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Monograma RO — Versión Fondo Claro">
+  <defs>
+    <clipPath id="ro-baseline-light">
+      <rect x="0" y="18" width="64" height="29" />
+    </clipPath>
+  </defs>
+  <!-- Marco arquitectónico -->
+  <rect x="3" y="3" width="58" height="58" stroke="#18191B" stroke-width="2.4" />
+  <!-- Escuadra de acento -->
+  <rect x="3" y="3" width="11.5" height="11.5" fill="#C84B28" />
+  <!-- Letra R -->
+  <path d="M15.5 47V21.7H26.8C30.6 21.7 33.2 24 33.2 27.6C33.2 31.2 30.6 33.5 26.8 33.5H15.5" stroke="#18191B" stroke-width="3.4" stroke-linecap="butt" stroke-linejoin="miter" />
+  <line x1="25.5" y1="33.5" x2="34.2" y2="48.5" stroke="#18191B" stroke-width="3.4" clip-path="url(#ro-baseline-light)" />
+  <!-- Letra O -->
+  <rect x="39.5" y="21.7" width="12.5" height="23.6" rx="6.25" stroke="#C84B28" stroke-width="3.4" />
+</svg>

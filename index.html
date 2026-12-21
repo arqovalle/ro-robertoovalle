@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RO · Roberto Ovalle — BIM · Iluminación Arquitectónica · CAD Management B2B</title>
+  <meta name="description" content="Servicios técnicos B2B en metodología BIM, diseño de iluminación arquitectónica y CAD Management para estudios de arquitectura, constructoras y desarrolladoras en Guatemala y modalidad remota." />
+  <meta property="og:title" content="RO · Roberto Ovalle — Servicios Técnicos B2B (BIM · Iluminación · CAD)" />
+  <meta property="og:description" content="Soporte técnico externo especializado en metodología BIM, ingeniería lumínica y gestión documental CAD bajo demanda." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/brand/ro-favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand">
+        <img src="assets/brand/ro-monogram-dark.svg" alt="Monograma RO" />
+        <div class="nav-brand-text">
+          <span class="nav-brand-name">RO · ROBERTO OVALLE</span>
+          <span class="nav-brand-sub" data-i18n="nav.sub">BIM · ILUMINACIÓN · CAD</span>
+        </div>
+      </a>
+
+      <nav id="nav-links" class="nav-links" aria-label="Navegación principal">
+        <a href="#servicios" data-i18n="nav.services">Servicios B2B</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#proceso" data-i18n="nav.process">Metodología</a>
+        <a href="#perfil" data-i18n="nav.profile">Trayectoria</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="#contacto" class="btn btn-primary btn-sm nav-cta-desktop" data-i18n="nav.cta">Solicitar propuesta</a>
+        <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="Abrir menú">MENÚ</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO ==================== -->
+  <section id="top" class="hero grid-blueprint-dark">
+    <div class="container hero-grid">
+      <div>
+        <div class="kicker">
+          <span class="kicker-dot"></span>
+          <span data-i18n="hero.kicker">OUTSOURCING TÉCNICO B2B · GUATEMALA &amp; REMOTO</span>
+        </div>
+
+        <h1 data-i18n-html="hero.title">
+          Soporte técnico externo en <span class="accent">BIM, Iluminación y CAD.</span>
+        </h1>
+
+        <p class="hero-lead" data-i18n="hero.lead">
+          Incorpore capacidad técnica especializada a su estudio de arquitectura, constructora o desarrolladora bajo un modelo flexible por entregables: coordinación BIM multidisciplinaria, estudios fotométricos con especificación de luminarias y documentación constructiva lista para trámites en Guatemala, sin costos fijos de planilla ni curva de capacitación.
+        </p>
+
+        <div class="hero-cta-row">
+          <button type="button" class="btn btn-primary js-email-action" data-i18n="hero.ctaPrimary">
+            Enviar correo electrónico →
+          </button>
+          <button type="button" class="btn btn-outline-dark js-linkedin-action" data-i18n="hero.ctaSecondary">
+            Conectar en LinkedIn
+          </button>
+          <a href="#proyectos" class="btn btn-outline-dark" data-i18n="hero.ctaProjects">
+            Explorar proyectos
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div>
+            <div class="metric-val">+10<span> años</span></div>
+            <div class="metric-label" data-i18n="hero.m1">Trayectoria en diseño, BIM, iluminación y CAD</div>
+          </div>
+          <div>
+            <div class="metric-val">+200<span> proy.</span></div>
+            <div class="metric-label" data-i18n="hero.m2">Desarrollos verticales, residenciales y de salud</div>
+          </div>
+          <div>
+            <div class="metric-val">ACI<span> · Pro</span></div>
+            <div class="metric-label" data-i18n="hero.m3">Certificaciones Autodesk, Capacitación &amp; IA</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <div class="hero-frame-bar">
+            <span>NAVISWORKS · REVIT MEP · FEDERADO</span>
+            <span class="tag-live">LOD 350 · COORD</span>
+          </div>
+          <img src="assets/projects/01-bim-coordinacion-federada.jpg" alt="BIM Management y coordinación multidisciplinaria en proyectos de gran complejidad" />
+          <div class="hero-frame-caption">
+            <div>
+              <strong data-i18n="hero.cardTitle">BIM Management — Proyectos de Gran Complejidad</strong>
+              <span data-i18n="hero.cardSub">Integración de Arquitectura e Instalaciones MEP en modelos federados</span>
+            </div>
+            <span class="font-mono" style="color:var(--ro-terracotta); font-size:0.72rem; white-space:nowrap; flex-shrink:0;">01 / BIM</span>
+          </div>
+        </div>
+
+        <div class="hero-profile-card">
+          <img src="assets/brand/roberto-ovalle-portrait.jpg" alt="Roberto Ovalle" />
+          <div class="hero-profile-meta">
+            <strong>Roberto Ovalle</strong>
+            <span data-i18n="hero.profileRole">Arquitectura, Diseño y Desarrollo de Proyectos</span>
+            <span class="mono-sub" data-i18n="hero.profileCreds">BIM Manager · Iluminación · CAD Manager · Capacitación</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== B2B ADVANTAGE STRIP ==================== -->
+  <section class="section-light grid-blueprint-light">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-code" data-i18n="b2b.code">01 / MODELO DE COLABORACIÓN B2B</div>
+          <h2 data-i18n="b2b.title">Ventajas estratégicas de la tercerización técnica</h2>
+        </div>
+        <p class="section-sub" data-i18n="b2b.sub">
+          Una estructura diseñada para firmas de arquitectura, desarrolladoras inmobiliarias y constructoras que requieren ejecución senior sin incrementar costos fijos operativos.
+        </p>
+      </div>
+
+      <div class="b2b-grid">
+        <article class="b2b-card">
+          <div class="b2b-num">01 / EFICIENCIA</div>
+          <h3 data-i18n="b2b.c1t">Optimización de estructura fija</h3>
+          <p data-i18n="b2b.c1d">Inversión exclusiva por proyecto, etapa o entregable definido; sin pasivo laboral, cargas administrativas ni licencias de software subutilizadas.</p>
+        </article>
+        <article class="b2b-card">
+          <div class="b2b-num">02 / ESPECIALIZACIÓN</div>
+          <h3 data-i18n="b2b.c2t">Integración inmediata sin capacitación</h3>
+          <p data-i18n="b2b.c2d">Aporte técnico desde el primer día con respaldo de certificaciones oficiales (AutoCAD Certified Professional, BIM Modeler y Capacitación Certificada).</p>
+        </article>
+        <article class="b2b-card">
+          <div class="b2b-num">03 / PRECISIÓN</div>
+          <h3 data-i18n="b2b.c3t">Mitigación de reprocesos en obra</h3>
+          <p data-i18n="b2b.c3d">Coordinación BIM preventiva, validación fotométrica rigurosa y expedientes constructivos completos que agilizan licencias y reducen desviaciones en campo.</p>
+        </article>
+        <article class="b2b-card">
+          <div class="b2b-num">04 / INNOVACIÓN</div>
+          <h3 data-i18n="b2b.c4t">Flujos potenciados con IA y datos</h3>
+          <p data-i18n="b2b.c4d">Implementación de inteligencia artificial para optimización de tiempos de producción, estandarización documental y control analítico.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES (4 PILLARS) ==================== -->
+  <section id="servicios" class="section-paper">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-code" data-i18n="services.code">02 / SERVICIOS ESPECIALIZADOS</div>
+          <h2 data-i18n="services.title">Cuatro pilares técnicos bajo un mismo estándar</h2>
+        </div>
+        <p class="section-sub" data-i18n="services.sub">
+          Contratación flexible por especialidad puntual —como coordinación MEP o ingeniería lumínica— o mediante la integración completa de la documentación del proyecto.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-tag" data-i18n="services.s1tag">01 · METODOLOGÍA BIM</span>
+            <span class="service-tools">Revit · Navisworks · ACC</span>
+          </div>
+          <h3 data-i18n="services.s1t">Modelado, Coordinación y Gestión BIM</h3>
+          <p data-i18n="services.s1p">Desarrollo de modelos constructivos enfocados en la trazabilidad de la información y la resolución temprana de conflictos multidisciplinarios.</p>
+          <ul class="service-list">
+            <li data-i18n="services.s1l1">Modelado BIM multidisciplinario en Autodesk Revit (Arquitectura, Estructura e Instalaciones MEP).</li>
+            <li data-i18n="services.s1l2">Federación de modelos y auditoría de interferencias mediante Navisworks Manage y BIM 360 / ACC.</li>
+            <li data-i18n="services.s1l3">Extracción automatizada de cuantificaciones y control estructurado de información constructiva.</li>
+            <li data-i18n="services.s1l4">Elaboración de Planes de Ejecución BIM (BEP), plantillas corporativas y familias paramétricas.</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-tag" data-i18n="services.s2tag">02 · ILUMINACIÓN ARQUITECTÓNICA</span>
+            <span class="service-tools" data-i18n="services.s2tools">Fotometría · IES/LDT · AutoCAD</span>
+          </div>
+          <h3 data-i18n="services.s2t">Diseño de Iluminación y Especificación</h3>
+          <p data-i18n="services.s2p">Propuestas lumínicas respaldadas por simulación fotométrica normativa para espacios interiores, fachadas, comercio y arquitectura residencial.</p>
+          <ul class="service-list">
+            <li data-i18n="services.s2l1">Estudios fotométricos, análisis de niveles lumínicos y curvas isolux con software especializado.</li>
+            <li data-i18n="services.s2l2">Desarrollo de plantas de iluminación, diseño de fachadas, cielos reflejados y detalles de montaje.</li>
+            <li data-i18n="services.s2l3">Definición de circuitos, lógicas de control y programación de escenas de encendido.</li>
+            <li data-i18n="services.s2l4">Especificación técnica de luminarias (potencia, flujo, temperatura, ópticas) y auditoría de cotizaciones.</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-tag" data-i18n="services.s3tag">03 · CAD MANAGEMENT</span>
+            <span class="service-tools">AutoCAD Pro · Revit · Normativa GT</span>
+          </div>
+          <h3 data-i18n="services.s3t">Documentación Constructiva y Trámites GT</h3>
+          <p data-i18n="services.s3p">Producción y administración de planificaciones constructivas precisas y normadas para agilizar aprobaciones municipales y ejecución en obra.</p>
+          <ul class="service-list">
+            <li data-i18n="services.s3l1">Planificaciones integrales en CAD/BIM para trámites de licencias municipales y expedientes MARN en Guatemala.</li>
+            <li data-i18n="services.s3l2">Elaboración de detalles técnico-constructivos, modulaciones, acabados, cielos e instalaciones.</li>
+            <li data-i18n="services.s3l3">Gestión de estándares gráficos, plumillas, capas y bibliotecas corporativas de bloques y familias.</li>
+            <li data-i18n="services.s3l4">Acompañamiento técnico en supervisión de obra, bitácoras de campo y verificación contra planos.</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-tag" data-i18n="services.s4tag">04 · CAPACITACIÓN &amp; IA</span>
+            <span class="service-tools" data-i18n="services.s4tools">AutoCAD · Revit · IA Aplicada</span>
+          </div>
+          <h3 data-i18n="services.s4t">Capacitación Técnica y Flujos con IA</h3>
+          <p data-i18n="services.s4p">Transferencia metodológica y optimización operativa orientada a equipos técnicos que buscan elevar su estándar documental y productividad.</p>
+          <ul class="service-list">
+            <li data-i18n="services.s4l1">Capacitación corporativa en AutoCAD, Revit y metodología BIM con respaldo oficial certificado.</li>
+            <li data-i18n="services.s4l2">Implementación práctica de Inteligencia Artificial para optimización de tiempos y mejora de procesos.</li>
+            <li data-i18n="services.s4l3">Auditoría y estructuración de repositorios, plantillas y bibliotecas técnicas internas para estudios.</li>
+            <li data-i18n="services.s4l4">Respaldo docente técnico activo y actualización continua en analítica de datos e innovación tecnológica.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PORTFOLIO GALLERY ==================== -->
+  <section id="proyectos" class="section-dark grid-blueprint-dark">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-code" data-i18n="gallery.code">03 / GALERÍA DE PROYECTOS &amp; EVIDENCIA TÉCNICA</div>
+          <h2 data-i18n="gallery.title">Experiencia comprobada en BIM, Iluminación y CAD</h2>
+        </div>
+        <p class="section-sub" data-i18n="gallery.sub">
+          Seleccione cualquier proyecto para inspeccionar en detalle el alcance técnico, la disciplina ejecutada y el ecosistema de software aplicado.
+        </p>
+      </div>
+
+      <div class="gallery-toolbar">
+        <div class="filter-bar" role="tablist" aria-label="Filtrar proyectos">
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="gallery.fAll">Todos (08)</button>
+          <button type="button" class="filter-btn" data-filter="bim" data-i18n="gallery.fBim">Metodología BIM</button>
+          <button type="button" class="filter-btn" data-filter="lighting" data-i18n="gallery.fLight">Iluminación</button>
+          <button type="button" class="filter-btn" data-filter="cad" data-i18n="gallery.fCad">CAD &amp; Obra</button>
+        </div>
+
+        <div class="carousel-controls" aria-label="Controles del carrusel">
+          <span id="carousel-counter" class="carousel-counter">01 / 08</span>
+          <button id="car-prev" type="button" class="car-btn" aria-label="Proyecto anterior">←</button>
+          <button id="car-toggle" type="button" class="car-btn" aria-label="Pausar o reproducir carrusel">❚❚</button>
+          <button id="car-next" type="button" class="car-btn" aria-label="Siguiente proyecto">→</button>
+        </div>
+      </div>
+
+      <div id="carousel-viewport" class="carousel-viewport" aria-roledescription="carousel">
+        <div id="gallery-grid" class="carousel-track">
+          <!-- Populated dynamically from app.js -->
+        </div>
+      </div>
+
+      <div class="carousel-footer">
+        <div id="carousel-dots" class="carousel-dots" role="tablist" aria-label="Seleccionar diapositiva"></div>
+        <div id="carousel-status" class="carousel-status" data-i18n="gallery.autoHint">AUTO-AVANCE ACTIVO · PAUSA AL PASAR EL CURSOR</div>
+      </div>
+
+      <div class="gallery-note" data-i18n="gallery.note">
+        Nota de confidencialidad: diversos proyectos ejecutados en colaboración con firmas aliadas —entre ellos edificios de apartamentos en Zona 13 y Zona 14, residencias unifamiliares categoría Triple A y residencias de descanso en Amatitlán— se presentan bajo criterios de anonimización comercial.
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== B2B WORKFLOW PROCESS ==================== -->
+  <section id="proceso" class="section-light grid-blueprint-light">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-code" data-i18n="process.code">04 / METODOLOGÍA DE TRABAJO</div>
+          <h2 data-i18n="process.title">Esquema de colaboración B2B en cuatro etapas</h2>
+        </div>
+        <p class="section-sub" data-i18n="process.sub">
+          Un flujo estructurado, con cronogramas definidos y entregables plenamente compatibles con los estándares internos de cada firma.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-step">
+          <div class="step-num">01</div>
+          <h3 data-i18n="process.p1t">Evaluación de alcance</h3>
+          <p data-i18n="process.p1d">Recepción de información base, anteproyecto o requerimientos técnicos (BIM, iluminación o documentación CAD) para definir el alcance exacto.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">02</div>
+          <h3 data-i18n="process.p2t">Propuesta técnica y económica</h3>
+          <p data-i18n="process.p2d">Presentación formal de cronograma, hitos de validación y honorarios cerrados por entregable o fase, sin compromisos fijos mensuales.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">03</div>
+          <h3 data-i18n="process.p3t">Desarrollo y control de calidad</h3>
+          <p data-i18n="process.p3d">Producción bajo estándares CAD/BIM acordados, incorporando entregas parciales de verificación junto al equipo directivo del proyecto.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-num">04</div>
+          <h3 data-i18n="process.p4t">Entrega final verificada</h3>
+          <p data-i18n="process.p4d">Emisión de archivos editables y documentación lista para trámite u obra (.RVT, .NWD, .DWG, .PDF, reportes fotométricos y tablas de especificación).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROFILE, STATEMENT & CREDENTIALS ==================== -->
+  <section id="perfil" class="section-paper">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-code" data-i18n="about.code">05 / TRAYECTORIA &amp; RESPALDO TÉCNICO</div>
+          <h2 data-i18n="about.title">Respaldo técnico y formación verificada</h2>
+        </div>
+        <p class="section-sub" data-i18n="about.sub">
+          Formación en arquitectura sostenible, más de diez años en producción documental y certificaciones oficiales en Autodesk, análisis de datos e IA aplicada.
+        </p>
+      </div>
+
+      <div class="about-stack">
+        <!-- Photo + Personal Statement side by side -->
+        <div class="profile-feature">
+          <div class="profile-feature-photo">
+            <img src="assets/brand/roberto-ovalle-portrait.jpg" alt="Roberto Ovalle — Especialista BIM, Iluminación y CAD Manager" />
+          </div>
+          <div class="profile-feature-body">
+            <h3>Roberto Ovalle</h3>
+            <div class="role-line" data-i18n="about.roleLine">RO · ROBERTO OVALLE · GUATEMALA</div>
+            <p data-i18n="about.statement1">
+              En el camino de la arquitectura —forjado entre el arte y la técnica— nunca se puede dar por sentado que se ha alcanzado todo el conocimiento posible. Con esa convicción he recorrido una trayectoria de aprendizaje continuo en métodos, prácticas y tecnologías aplicadas al diseño, la construcción y el ciclo de vida de las edificaciones, siempre con el objetivo de generar beneficio real para todas las partes involucradas.
+            </p>
+            <p data-i18n="about.statement2">
+              Hoy enfoco mi práctica en las especialidades BIM, entendiéndolo como una metodología que vincula la documentación técnica, el modelo tridimensional y la información constructiva relevante en un proceso bidireccional de diseño y retroalimentación, logrando una mejor comprensión de los retos de obra y soluciones óptimas.
+            </p>
+          </div>
+        </div>
+
+        <!-- Credentials listed below -->
+        <div>
+          <div class="section-code" data-i18n="about.credsTitle">ESPECIALIDADES Y CREDENCIALES</div>
+          <div class="creds-grid">
+            <div class="cred-item">
+              <strong>Autodesk Certified Instructor (ACI)</strong>
+            </div>
+            <div class="cred-item">
+              <strong>Autodesk Certified Professional: AutoCAD</strong>
+            </div>
+            <div class="cred-item">
+              <strong>Autodesk Certified BIM Modeler (Revit)</strong>
+            </div>
+            <div class="cred-item">
+              <strong data-i18n="about.c4t">Arquitectura — Diseño Sostenible</strong>
+            </div>
+            <div class="cred-item">
+              <strong data-i18n="about.c5t">Estrategias Basadas en Datos con Power BI</strong>
+            </div>
+            <div class="cred-item">
+              <strong data-i18n="about.c6t">Productividad con IA y Docencia Técnica</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact to quote or collaborate -->
+        <div class="cv-download-box">
+          <div>
+            <h4 data-i18n="about.contactBoxTitle">Contacto para Cotizar o Colaborar</h4>
+            <p data-i18n="about.contactBoxDesc">Si desea cotizar un servicio técnico o evaluar un esquema de colaboración B2B para su estudio o proyecto, póngase en contacto por correo electrónico o vía LinkedIn.</p>
+          </div>
+          <div class="cv-btn-grid">
+            <button type="button" class="cv-dl-link js-email-action">
+              <span data-i18n="contact.email">Enviar Correo Electrónico</span>
+              <span class="pdf-pill">EMAIL →</span>
+            </button>
+            <button type="button" class="cv-dl-link js-linkedin-action">
+              <span data-i18n="contact.linkedin">Contactar vía LinkedIn</span>
+              <span class="pdf-pill">LINKEDIN →</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT B2B (BUTTONS ONLY — NO EXPOSED EMAIL OR URL) ==================== -->
+  <section id="contacto" class="contact-section">
+    <div class="container">
+      <div class="contact-banner">
+        <div>
+          <div class="contact-banner-head">
+            <img src="assets/brand/ro-monogram-accent.svg" alt="Monograma RO sobre Terracota" />
+            <h2 data-i18n="contact.title">¿Requiere soporte técnico especializado para su próximo proyecto?</h2>
+          </div>
+          <p data-i18n="contact.desc">
+            Será un gusto analizar el alcance de sus planos, requerimientos BIM o proyecto de iluminación arquitectónica y preparar una propuesta técnica formal con entregables y plazos definidos.
+          </p>
+        </div>
+
+        <div class="contact-links-box">
+          <button type="button" class="contact-cta-btn js-email-action">
+            <span data-i18n="contact.email">Enviar Correo Electrónico</span>
+            <span class="sub-mono" data-i18n="contact.emailBtnSub">Mensaje directo →</span>
+          </button>
+          <button type="button" class="contact-cta-btn js-linkedin-action">
+            <span data-i18n="contact.linkedin">Contactar vía LinkedIn</span>
+            <span class="sub-mono" data-i18n="contact.liBtnSub">Perfil profesional →</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 RO · ROBERTO OVALLE — <span data-i18n="footer.rights">GUATEMALA · BIM · ILUMINACIÓN · CAD MANAGEMENT</span></div>
+      <div class="footer-links">
+        <button type="button" class="footer-action-btn js-email-action" data-i18n="footer.email">Correo</button>
+        <button type="button" class="footer-action-btn js-linkedin-action">LinkedIn</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="lightbox-dialog">
+      <div class="lightbox-top">
+        <span id="lb-tag" class="lightbox-tag">BIM · MEP</span>
+        <div class="lightbox-controls">
+          <button id="lb-prev" type="button" class="lb-btn" aria-label="Anterior">←</button>
+          <button id="lb-next" type="button" class="lb-btn" aria-label="Siguiente">→</button>
+          <button id="lb-close" type="button" class="lb-btn" aria-label="Cerrar">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-media">
+        <img id="lb-img" src="" alt="" />
+      </div>
+      <div class="lightbox-body">
+        <h3 id="lb-title"></h3>
+        <p id="lb-desc"></p>
+        <div class="lightbox-meta">
+          <span id="lb-tools"></span>
+          <span id="lb-collab"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

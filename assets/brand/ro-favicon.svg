@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Favicon RO · Roberto Ovalle">
+  <defs>
+    <clipPath id="ro-baseline-fav">
+      <rect x="0" y="18" width="64" height="29" />
+    </clipPath>
+  </defs>
+  <rect width="64" height="64" rx="10" fill="#18191B" />
+  <rect x="5" y="5" width="54" height="54" stroke="#F3EFE6" stroke-width="2.2" />
+  <rect x="5" y="5" width="11" height="11" fill="#C84B28" />
+  <path d="M16.5 46.5V22H27C30.6 22 33 24.2 33 27.6C33 31 30.6 33.2 27 33.2H16.5" stroke="#F3EFE6" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter" />
+  <line x1="25.8" y1="33.2" x2="34" y2="48" stroke="#F3EFE6" stroke-width="3.6" clip-path="url(#ro-baseline-fav)" />
+  <rect x="39" y="22" width="12" height="22.8" rx="6" stroke="#C84B28" stroke-width="3.6" />
+</svg>
