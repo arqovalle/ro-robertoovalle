@@ -5,8 +5,8 @@
 
 const CONTACT_CHANNEL = {
   // Assembled dynamically at click time so static scrapers cannot read the email/profile URL
-  user: "arqovalle",
-  domain: "outlook.es",
+  user: "arqovallec",
+  domain: "gmail.com",
   liSlug: "arqovalle"
 };
 
